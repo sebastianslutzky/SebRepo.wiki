@@ -1,2 +1,3 @@
 Welcome to the SebRepo wiki!
-[[images/JenkinsPipeline - JenkinsPipeline.png]
+
+[[images/JenkinsPipeline - JenkinsPipeline.png]]
